@@ -1,0 +1,17 @@
+{
+  "slug": "handyfix",
+  "name": "HandyFix",
+  "headline": "Dein Smartphone.\nEinfach erklärt.",
+  "subtitle": "Tipps für iPhone und Android",
+  "bg": "#154a79",
+  "accent": "#a6d6ff",
+  "mark": "HF",
+  "public": "public",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "de/index.html",
+    "en/index.html",
+    "es/index.html"
+  ]
+}
